@@ -1,0 +1,1071 @@
+{
+  "generated_at": "2026-12-03T07:52:44+09:00",
+  "date": "2026-12-03",
+  "day_of_week": "木",
+  "tiers_included": [
+    1,
+    2,
+    3
+  ],
+  "articles": [
+    {
+      "id": "2026-12-03-001",
+      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+      "source": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "is_primary": true,
+      "media_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "category": "vendor_updates",
+      "category_label": "ベンダー更新",
+      "tier": 1,
+      "score": {
+        "total": 92,
+        "relevance": 38,
+        "impact": 27,
+        "actionability": 27
+      },
+      "summary": "AWS AI Factoriesで、Anthropic ClaudeとOpenAIのモデルをAmazon Bedrock経由で顧客自身のデータセンター内で推論実行できるようになった。ClaudeがAWS経由でオンプレミス提供されるのは初めてと報じられている。",
+      "why_important": "データを外に出せない金融・公共・製造の顧客にとって、最新モデルを自社DC内で使う選択肢になる。提供条件・対象地域は原典で要確認。",
+      "adxi_insight": "クラウド持ち出し不可を理由に生成AIを見送ってきた顧客へ、オンプレ推論前提の構成案を再提案できる。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-002",
+      "title": "SCSKがエンジニア4000人を“AI駆動開発”に移行――「高速ウオーターフォール」の全容",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news035.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "it_consul",
+      "category_label": "SIer・コンサル動向",
+      "tier": 1,
+      "score": {
+        "total": 86,
+        "relevance": 36,
+        "impact": 26,
+        "actionability": 24
+      },
+      "summary": "SCSKが要件定義からテストまでの全工程をAIエージェントでつなぐ「AI駆動開発ワークフロー」の導入を開始し、エンジニア4000人規模で移行する。工程間の引き継ぎや手戻りを省き、二重の品質チェックで「高速ウオーターフォール」を実現するという。",
+      "why_important": "大手SIerが開発プロセス全体をAI前提に組み替える動きで、受託開発の価格・納期の前提が変わり得る。人数等の数値は原典で要確認。",
+      "adxi_insight": "顧客のSIer選定や内製化支援で、AI駆動開発の工程設計・品質ゲートを比較軸として提示できる。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-003",
+      "title": "みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "dx_private",
+      "category_label": "民間DX事例",
+      "tier": 1,
+      "score": {
+        "total": 84,
+        "relevance": 36,
+        "impact": 24,
+        "actionability": 24
+      },
+      "summary": "みずほFGは将来的に数千体規模のAIエージェント活用を構想しており、市民開発の広がりに備えて業務システムへのアクセス権限やLLM利用コストを管理する仕組みを整備している。",
+      "why_important": "国内メガバンクのエージェント統制の実例で、権限・コスト管理が大規模展開の前提になることを示す。詳細は原文参照。",
+      "adxi_insight": "エージェント展開支援の提案に、権限設計・コスト配賦・台帳管理をセットで組み込む根拠になる。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-004",
+      "title": "AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003614/",
+      "is_primary": false,
+      "media_url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120200002/",
+      "category": "vendor_updates",
+      "category_label": "ベンダー更新",
+      "tier": 1,
+      "score": {
+        "total": 83,
+        "relevance": 35,
+        "impact": 24,
+        "actionability": 24
+      },
+      "summary": "AWSが、AIエージェントが企業のルールに従って動作するよう制御する「AWS Greenlight」をプレビュー公開した。自動推論でルールの有効性を検証し、実行時に違反するツール呼び出しを外部からブロックする。自然言語でルールを書ける。",
+      "why_important": "エージェントの逸脱を仕組みで防ぐ手段で、業務適用の範囲を広げる材料になる。プレビューの提供条件は原典で要確認。",
+      "adxi_insight": "業務エージェント導入時のガードレール設計に、Greenlightを選択肢として組み込み検証する。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-005",
+      "title": "MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "vendor_updates",
+      "category_label": "ベンダー更新",
+      "tier": 1,
+      "score": {
+        "total": 82,
+        "relevance": 36,
+        "impact": 22,
+        "actionability": 24
+      },
+      "summary": "AnthropicがClaudeとClaude CodeでMCPサーバの新機能を利用可能にした。MCPサーバがスキルも提供できる「Skills over MCP」のパブリックβ版や、長時間のインタラクティブ作業を扱う「Tasks」などが含まれる。",
+      "why_important": "社内ツールと業務手順をMCP経由でまとめて配布できるようになり、Claude活用の標準化が進めやすくなる。β版の仕様は原典で要確認。",
+      "adxi_insight": "顧客向けに業務手順をスキル化しMCPで配る構成を、Claude導入支援の標準メニューにできる。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-006",
+      "title": "MUFG、AWSを主要AIプロバイダーの一つに選定 「AIネイティブ企業」への変革を推進",
+      "source": "EnterpriseZine",
+      "url": "https://enterprisezine.jp/news/detail/25632",
+      "is_primary": false,
+      "media_url": "https://cloud.watch.impress.co.jp/docs/event/2160937.html",
+      "category": "dx_private",
+      "category_label": "民間DX事例",
+      "tier": 1,
+      "score": {
+        "total": 80,
+        "relevance": 34,
+        "impact": 25,
+        "actionability": 21
+      },
+      "summary": "AWSは、MUFGが2017年から進める「クラウドファースト戦略」を拡大し、AWSを主要AIプロバイダーの一つに選定して連携を強化すると発表した。MUFGは「AIネイティブ企業」への変革を掲げる。",
+      "why_important": "国内最大級の金融グループがAI基盤でのAWS活用を明確にした事例で、金融業界の基盤選定に影響しうる。",
+      "adxi_insight": "金融顧客へのBedrock活用提案で、MUFGの選定を業界動向として引用できる。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-007",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "is_primary": true,
+      "media_url": "https://ai.watch.impress.co.jp/docs/news/2161120.html",
+      "category": "vendor_updates",
+      "category_label": "ベンダー更新",
+      "tier": 2,
+      "score": {
+        "total": 76,
+        "relevance": 32,
+        "impact": 24,
+        "actionability": 20
+      },
+      "summary": "OpenAIとAWSが提携を拡大し、Amazon Bedrock上でのサイバー特化モデル提供、対象顧客へのクレジット、共同エンジニアリング支援を通じて企業のサイバー防御とAIの実運用化を支援する。Daybreak経由でアプリの脆弱性発見も可能になる。",
+      "why_important": "OpenAIモデルをAWS上で使う選択肢が広がり、マルチベンダー構成の検討材料になる。対象顧客の条件は原典で要確認。",
+      "adxi_insight": "AWS中心の顧客にもOpenAIモデルを含めた比較検証を提案できる。セキュリティ用途のPoC候補。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-008",
+      "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+      "source": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+      "is_primary": true,
+      "media_url": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+      "category": "ai_llm",
+      "category_label": "生成AI・LLM",
+      "tier": 2,
+      "score": {
+        "total": 72,
+        "relevance": 30,
+        "impact": 22,
+        "actionability": 20
+      },
+      "summary": "Amazon Bedrock AgentCoreのマネージドハーネスが、Amazonのオープンウェイト推論モデル「Ergo」に対応した。報道によればErgoは総1.1兆パラメータで商用利用可能、Bedrockでは入力1ドル／出力3ドル（100万トークンあたり）とされる。",
+      "why_important": "低コストな米国製オープンモデルがエージェント基盤で選べるようになり、コスト設計の選択肢が増える。料金は原典で要確認。",
+      "adxi_insight": "コスト重視の開発支援・エージェント案件で、Ergoを比較対象モデルとしてベンチマークする。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-009",
+      "title": "Excel、Word、パワポの牙城崩すか――AWS Quick、「AIと共同編集」できるOffice製品群追加",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news039.html",
+      "is_primary": false,
+      "media_url": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news025.html",
+      "category": "ai_product",
+      "category_label": "AIプロダクト",
+      "tier": 2,
+      "score": {
+        "total": 70,
+        "relevance": 30,
+        "impact": 22,
+        "actionability": 18
+      },
+      "summary": "AWSがAIワークスペース「AWS Quick」に、AIと共同編集できる文書・表計算・スライドツール「Quick Docs」「Quick Sheets」「Quick Slides」を追加すると発表した。7業界向けカタログやオフラインAI機能も加わる。",
+      "why_important": "Microsoft 365中心の業務環境にAWSが参入する動きで、顧客の生産性ツール選定に影響しうる。",
+      "adxi_insight": "生成AI活用研修や業務設計で、M365 Copilotとの比較観点を整理しておく。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-010",
+      "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+      "source": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+      "is_primary": true,
+      "media_url": null,
+      "category": "vendor_updates",
+      "category_label": "ベンダー更新",
+      "tier": 2,
+      "score": {
+        "total": 70,
+        "relevance": 30,
+        "impact": 20,
+        "actionability": 20
+      },
+      "summary": "Amazon Bedrock AgentCoreに、エージェント単位・フリート単位のコスト可視化機能と、低コストな評価機能が追加された。AIエージェントの監視・配賦・最適化を支援する。",
+      "why_important": "エージェントの利用コスト管理は本番展開時の課題で、配賦の仕組みが標準で用意される。詳細は原文参照。",
+      "adxi_insight": "エージェント運用支援でコスト配賦レポートを標準成果物に含める。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-011",
+      "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+      "source": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+      "is_primary": true,
+      "media_url": null,
+      "category": "vendor_updates",
+      "category_label": "ベンダー更新",
+      "tier": 2,
+      "score": {
+        "total": 68,
+        "relevance": 29,
+        "impact": 19,
+        "actionability": 20
+      },
+      "summary": "AWS Agent Registryに、組織全体で稼働する全エージェントを一覧できる「フリートビュー」が追加された。管理者が集中的にガバナンスを効かせられる。",
+      "why_important": "エージェントの台帳管理を基盤側で行えるようになり、統制設計の負担が減る。",
+      "adxi_insight": "大企業向けにエージェント台帳と承認フローの設計支援を提案できる。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-012",
+      "title": "救急業務のAX・DX推進に係る技術カタログに掲載するシステムの公募",
+      "source": "総務省",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001320.html",
+      "is_primary": true,
+      "media_url": null,
+      "category": "dx_gov",
+      "category_label": "行政DX",
+      "tier": 2,
+      "score": {
+        "total": 68,
+        "relevance": 30,
+        "impact": 18,
+        "actionability": 20
+      },
+      "summary": "総務省が「救急業務のAX・DX推進に係る技術カタログ」に掲載するシステムの公募を行う。",
+      "why_important": "自治体消防の調達につながる技術カタログで、掲載が行政案件の入口になり得る。公募要件・期限は原典で要確認。",
+      "adxi_insight": "該当ソリューションを持つパートナーと組んで応募を検討できる。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-013",
+      "title": "Introducing AWS Continuum for software supply chain (Preview)",
+      "source": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+      "is_primary": true,
+      "media_url": null,
+      "category": "security",
+      "category_label": "AIセキュリティ",
+      "tier": 2,
+      "score": {
+        "total": 65,
+        "relevance": 28,
+        "impact": 19,
+        "actionability": 18
+      },
+      "summary": "AWSが、開発者とAIエージェントをソフトウェアサプライチェーン攻撃から守る「AWS Continuum for software supply chain」をプレビュー公開した。",
+      "why_important": "AIエージェントが依存パッケージを扱う場面のリスク対策として注目される。詳細は原文参照。",
+      "adxi_insight": "AI駆動開発の導入支援でサプライチェーン対策をチェック項目に加える。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-014",
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "source": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+      "is_primary": true,
+      "media_url": null,
+      "category": "vendor_updates",
+      "category_label": "ベンダー更新",
+      "tier": 2,
+      "score": {
+        "total": 64,
+        "relevance": 28,
+        "impact": 18,
+        "actionability": 18
+      },
+      "summary": "AWS Ops Agent（旧AWS DevOps Agent）が、ネットワーク、AIワークロード運用、FinOps、Well-Architected最適化の領域まで専門知識を拡張した。",
+      "why_important": "クラウド運用のAI化が進み、運用保守の工数構造が変わり得る。",
+      "adxi_insight": "運用保守案件でOps Agentの適用範囲を検証し、省力化提案に活かす。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-015",
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+      "source": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "is_primary": true,
+      "media_url": null,
+      "category": "vendor_updates",
+      "category_label": "ベンダー更新",
+      "tier": 2,
+      "score": {
+        "total": 63,
+        "relevance": 27,
+        "impact": 18,
+        "actionability": 18
+      },
+      "summary": "AWSがAmazon Aurora PostgreSQLのデータベースブランチング機能をプレビュー提供した。開発者やAIコーディングエージェントが本番相当のデータに対して安全に変更をテストできる。",
+      "why_important": "AIエージェントによる開発で課題になるDB変更の安全な検証手段になる。プレビュー条件は原典で要確認。",
+      "adxi_insight": "AI駆動開発支援で、DB変更を伴う作業の検証環境設計に組み込める。",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-016",
+      "title": "Akamai、自社構築・既存運用を問わず全AIエージェントを保護できる「Akamai Agent Security」発表",
+      "source": "EnterpriseZine",
+      "url": "https://enterprisezine.jp/news/detail/25626",
+      "is_primary": false,
+      "media_url": null,
+      "category": "security",
+      "category_label": "AIセキュリティ",
+      "tier": 2,
+      "score": {
+        "total": 63,
+        "relevance": 28,
+        "impact": 18,
+        "actionability": 17
+      },
+      "summary": "Akamaiが、自社構築・既存運用を問わず全AIエージェントを探索・管理・保護する「Akamai Agent Security」を発表した。",
+      "why_important": "AIエージェントの棚卸しと保護が製品として出そろい始めた。詳細は原文参照。",
+      "adxi_insight": "エージェント統制の提案で、Akamai等のセキュリティ製品との組み合わせを比較検討する。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-017",
+      "title": "「消防指令業務のAIトランスフォーメーション推進に係る検討会」の開催",
+      "source": "総務省",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001319.html",
+      "is_primary": true,
+      "media_url": null,
+      "category": "dx_gov",
+      "category_label": "行政DX",
+      "tier": 2,
+      "score": {
+        "total": 63,
+        "relevance": 29,
+        "impact": 18,
+        "actionability": 16
+      },
+      "summary": "総務省が「消防指令業務のAIトランスフォーメーション推進に係る検討会」を開催する。",
+      "why_important": "消防指令業務へのAI導入方針が国で議論され始めた。詳細は原文参照。",
+      "adxi_insight": "行政向けAI提案の動向として議論内容をウォッチする。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-018",
+      "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」 1PasswordがChatGPT＆Claudeで6080件検証",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+      "is_primary": false,
+      "media_url": null,
+      "category": "security",
+      "category_label": "AIセキュリティ",
+      "tier": 2,
+      "score": {
+        "total": 62,
+        "relevance": 28,
+        "impact": 18,
+        "actionability": 16
+      },
+      "summary": "1Passwordの研究チームが、ChatGPTとClaudeが生成した脆弱性修正パッチ6080件を検証し、約4回に3回は欠陥ありと報告した。",
+      "why_important": "AI生成コードのセキュリティ修正をそのまま採用するリスクを示すデータ。数値は原典で要確認。",
+      "adxi_insight": "AI駆動開発支援で、セキュリティ修正は人のレビューを必須とする運用ルールの根拠に使える。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-019",
+      "title": "自治体職員向けAI「ジチタスク」、公用文チェックなど10業務で先行提供",
+      "source": "AI Watch",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2156458.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "dx_gov",
+      "category_label": "行政DX",
+      "tier": 2,
+      "score": {
+        "total": 62,
+        "relevance": 28,
+        "impact": 17,
+        "actionability": 17
+      },
+      "summary": "イマクリエが自治体職員向け業務AIエージェント「ジチタスク」を開発し、公用文チェックなど10業務に対応するβ版の先行提供を12月1日から順次始めた。フルサポート契約自治体には追加費用なしで提供する。",
+      "why_important": "自治体業務に特化したエージェントの具体例で、行政DXの導入形態の参考になる。",
+      "adxi_insight": "自治体向け提案で、業務別エージェントの切り出し方の参考にする。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-020",
+      "title": "Okta、AIエージェントのセキュリティ標準「Blueprint Alliance」を提唱──AWSやCrowdStrikeらと業界横断で統制へ",
+      "source": "EnterpriseZine",
+      "url": "https://enterprisezine.jp/news/detail/25622",
+      "is_primary": false,
+      "media_url": null,
+      "category": "security",
+      "category_label": "AIセキュリティ",
+      "tier": 2,
+      "score": {
+        "total": 61,
+        "relevance": 27,
+        "impact": 18,
+        "actionability": 16
+      },
+      "summary": "Okta JapanはAIエージェントのセキュリティ標準「Blueprint Alliance」を紹介した。AWSやCrowdStrikeらと業界横断で統制を目指す。",
+      "why_important": "エージェントのID管理・認可の業界標準化が進む動き。詳細は原文参照。",
+      "adxi_insight": "エージェントのID設計方針を顧客に示す際の参照枠として押さえる。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-021",
+      "title": "日立ソリューションズ、「建設業向けAIエージェント活用ソリューション」の文書作成支援機能を拡充",
+      "source": "クラウド Watch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2160881.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "it_consul",
+      "category_label": "SIer・コンサル動向",
+      "tier": 2,
+      "score": {
+        "total": 61,
+        "relevance": 27,
+        "impact": 17,
+        "actionability": 17
+      },
+      "summary": "日立ソリューションズが「建設業向けAIエージェント活用ソリューション」の文書作成支援機能を拡充し、12月2日から販売を開始した。自社専用の生成AI環境を構築・活用する形態。",
+      "why_important": "大手SIerが業界特化型エージェントを製品化する流れが続く。",
+      "adxi_insight": "建設業顧客への提案で、競合製品の機能水準として把握しておく。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-022",
+      "title": "EU ban on AI ‘nudification' apps starts to apply",
+      "source": "EU Digital Strategy",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "is_primary": true,
+      "media_url": null,
+      "category": "policy",
+      "category_label": "政策・規制",
+      "tier": 2,
+      "score": {
+        "total": 60,
+        "relevance": 26,
+        "impact": 20,
+        "actionability": 14
+      },
+      "summary": "EUのAI法で、AIによる「ヌーディフィケーション」アプリの禁止が適用開始された。",
+      "why_important": "EU AI法の禁止規定が順次適用されており、海外展開する顧客の対応確認が必要。適用範囲は原典で要確認。",
+      "adxi_insight": "EU関連顧客向けにAI法の適用スケジュールを整理して共有する。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-023",
+      "title": "SCSKサービスウェア、AIを活用した分析を取り入れた業務プロセスコンサルティングサービス「B-RAP」を提供",
+      "source": "クラウド Watch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2160539.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "it_consul",
+      "category_label": "SIer・コンサル動向",
+      "tier": 2,
+      "score": {
+        "total": 60,
+        "relevance": 27,
+        "impact": 16,
+        "actionability": 17
+      },
+      "summary": "SCSKサービスウェアが、AIを活用した業務分析手法を取り入れた業務プロセスコンサルティング「B-RAP」を12月1日に提供開始する。",
+      "why_important": "AI-Readyな業務プロセスへの変革をコンサル商材化する動きで、ADiXiの領域と重なる。",
+      "adxi_insight": "業務分析からAI適用までの提案パッケージを比較し、差別化ポイントを整理する。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-024",
+      "title": "CopilotアプリでWordもExcelも編集へ Officeアプリはもう開かなくていいのか",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news028.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "ai_product",
+      "category_label": "AIプロダクト",
+      "tier": 2,
+      "score": {
+        "total": 60,
+        "relevance": 27,
+        "impact": 17,
+        "actionability": 16
+      },
+      "summary": "MicrosoftがCopilotアプリにWord、Excel、PowerPointの編集機能を組み込んだ。AIへの依頼からファイルの仕上げまでを1アプリで進められる。",
+      "why_important": "M365の利用形態が変わり、社内展開・研修の内容見直しが必要になる。",
+      "adxi_insight": "Copilot導入支援・研修のコンテンツを新しい操作フローに合わせて更新する。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-025",
+      "title": "Announcing Conversational Analytics for Bigtable and Firestore",
+      "source": "Google Cloud AI",
+      "url": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
+      "is_primary": true,
+      "media_url": null,
+      "category": "vendor_updates",
+      "category_label": "ベンダー更新",
+      "tier": 3,
+      "score": {
+        "total": 59,
+        "relevance": 25,
+        "impact": 17,
+        "actionability": 17
+      },
+      "summary": "Google CloudがBigtableとFirestore向けに「Conversational Analytics」を発表した。運用データに対し会話形式で分析できるようにする。",
+      "why_important": "業務データへの自然言語アクセスが運用DBまで広がり、データ活用の入口が増える。",
+      "adxi_insight": "Google Cloud利用顧客へ、会話型分析のPoCを提案できる。",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-026",
+      "title": "スウェーデン発の法務AI「Legora」が日本で本格展開へ、弁護士ドットコム／グロービングと提携",
+      "source": "EnterpriseZine",
+      "url": "https://enterprisezine.jp/news/detail/25629",
+      "is_primary": false,
+      "media_url": null,
+      "category": "ai_product",
+      "category_label": "AIプロダクト",
+      "tier": 3,
+      "score": {
+        "total": 59,
+        "relevance": 26,
+        "impact": 17,
+        "actionability": 16
+      },
+      "summary": "スウェーデン発の法務AIエージェント基盤「Legora」が日本での本格展開を開始し、弁護士ドットコム、グロービングと提携した。",
+      "why_important": "法務領域の特化型AIが国内に本格参入し、業界別AI導入の競争が進む。",
+      "adxi_insight": "法務・管理部門向け提案で、特化型AIとの使い分けを示す。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-027",
+      "title": "しずおかFGの静銀経営コンサルティング、M&A業務にAIエージェント「SmartDD」導入",
+      "source": "EnterpriseZine",
+      "url": "https://enterprisezine.jp/news/detail/25624",
+      "is_primary": false,
+      "media_url": null,
+      "category": "dx_private",
+      "category_label": "民間DX事例",
+      "tier": 3,
+      "score": {
+        "total": 59,
+        "relevance": 26,
+        "impact": 16,
+        "actionability": 17
+      },
+      "summary": "セルダンのAIエージェント「SmartDD」を、しずおかFGの静銀経営コンサルティングがM&A業務に本格導入した。",
+      "why_important": "地銀グループの専門業務へのAIエージェント導入事例。",
+      "adxi_insight": "地銀・金融顧客向けに専門業務のエージェント化事例として紹介できる。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-028",
+      "title": "東芝、技術者役と知財部員役のAIが対話し発明提案の下書きを作成 知的財産管理サービス「IPeakMS」に搭載",
+      "source": "AI Watch",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2161143.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "dx_private",
+      "category_label": "民間DX事例",
+      "tier": 3,
+      "score": {
+        "total": 58,
+        "relevance": 25,
+        "impact": 16,
+        "actionability": 17
+      },
+      "summary": "東芝が知的財産管理サービス「IPeakMS」に、技術者役と知財部員役のAIエージェントが対話して発明提案の下書きを作る「アイデア発掘エージェント」を搭載した。",
+      "why_important": "マルチエージェントの対話で専門業務を支援する実装例。",
+      "adxi_insight": "製造業の知財・研究部門向けに、役割分担型エージェントの設計例として使える。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-029",
+      "title": "IT部門の半数超、「AIのROI目標未達」 Forrester予測",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news021.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "it_consul",
+      "category_label": "SIer・コンサル動向",
+      "tier": 3,
+      "score": {
+        "total": 56,
+        "relevance": 25,
+        "impact": 16,
+        "actionability": 15
+      },
+      "summary": "Forresterは、2027年に半数超のCIOがAI関連のROI目標を達成できないと予測した。AI意思決定者の45％は1年以内のプラスリターンを見込んでいるという。",
+      "why_important": "AI投資の成果説明への圧力が高まる見通し。数値は原典で要確認。",
+      "adxi_insight": "提案時にKPI設計と効果測定をセットで示し、ROI未達リスクへの備えを打ち出す。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-030",
+      "title": "AIエージェントの利用量・コスト、IDまでを一元管理 「Kong Konnect」に6つの新機能",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "vendor_updates",
+      "category_label": "ベンダー更新",
+      "tier": 3,
+      "score": {
+        "total": 52,
+        "relevance": 24,
+        "impact": 14,
+        "actionability": 14
+      },
+      "summary": "KongがAPI・AI接続管理基盤「Kong Konnect」のAI管理機能を拡充し、AIエージェントやMCPサーバのアクセス権限・認証情報・利用コスト・実行状況を一元管理できるようにした。",
+      "why_important": "エージェント基盤のゲートウェイ製品が増え、統制の選択肢が広がる。",
+      "adxi_insight": "マルチクラウド顧客のエージェント統制で、ゲートウェイ型の選択肢として比較する。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-031",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "is_primary": false,
+      "media_url": null,
+      "category": "funding",
+      "category_label": "資金調達・投資",
+      "tier": 3,
+      "score": {
+        "total": 50,
+        "relevance": 20,
+        "impact": 18,
+        "actionability": 12
+      },
+      "summary": "リライアンスのJioとAccentureが4億8000万ドル規模の合弁を設立し、米国のエンタープライズAI市場を狙う。リライアンスの事業でAI製品を開発・検証し、Accentureの顧客基盤で販売する。",
+      "why_important": "大手コンサルが事業会社と組んでAI製品を持つ動き。金額は原典で要確認。",
+      "adxi_insight": "コンサル×事業会社の共同製品化モデルとして、自社の協業戦略の参考にする。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-032",
+      "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+      "source": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+      "is_primary": true,
+      "media_url": null,
+      "category": "vendor_updates",
+      "category_label": "ベンダー更新",
+      "tier": 3,
+      "score": {
+        "total": 49,
+        "relevance": 22,
+        "impact": 14,
+        "actionability": 13
+      },
+      "summary": "Amazon Bedrock AgentCore runtimeが、ポリシーでAIエージェントの行動を制限するオープンソースのサンドボックス「Strands Box」に対応した。",
+      "why_important": "エージェントの実行環境を隔離する手段が増える。",
+      "adxi_insight": "エージェント本番化の安全設計で選択肢として検証する。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-033",
+      "title": "Sakana AI、モバイル版「Sakana AIアプリ」を無料公開 新モデル「Sakana Sawara」も今後発表予定",
+      "source": "AI Watch",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2161241.html",
+      "is_primary": false,
+      "media_url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003610/",
+      "category": "ai_product",
+      "category_label": "AIプロダクト",
+      "tier": 3,
+      "score": {
+        "total": 47,
+        "relevance": 22,
+        "impact": 14,
+        "actionability": 11
+      },
+      "summary": "Sakana AIが公式モバイルアプリ「Sakana AIアプリ」をApp StoreとGoogle Playで無料公開した。日本を含む8つの国と地域で利用でき、新モデル「Sakana Sawara」も今後発表予定。",
+      "why_important": "国内発AI企業の消費者向け展開。",
+      "adxi_insight": "国産モデルの動向として、今後のモデル発表をウォッチする。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-034",
+      "title": "NEC、災害対応AIを開発 衛星やドローンのデータ統合・分析",
+      "source": "AI Watch",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2161170.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "dx_private",
+      "category_label": "民間DX事例",
+      "tier": 3,
+      "score": {
+        "total": 47,
+        "relevance": 22,
+        "impact": 15,
+        "actionability": 10
+      },
+      "summary": "NECが、衛星やドローンなどのデータを統合・分析し、救援・復旧判断に必要な情報を自律的に取得する災害対応AI技術を開発した。",
+      "why_important": "防災領域のAI活用が進む。",
+      "adxi_insight": "自治体・インフラ顧客向けの事例として把握しておく。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-035",
+      "title": "Bringing dots to more people in ChatGPT",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "is_primary": true,
+      "media_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "category": "ai_product",
+      "category_label": "AIプロダクト",
+      "tier": 3,
+      "score": {
+        "total": 44,
+        "relevance": 20,
+        "impact": 14,
+        "actionability": 10
+      },
+      "summary": "OpenAIがプロアクティブなアシスタント機能「dots」をChatGPT Plusで世界提供した。アプリをまたいで日常タスクを処理する。",
+      "why_important": "個人向けエージェントの普及が進み、業務利用の期待値も上がる。",
+      "adxi_insight": "社内AI活用研修で最新機能として紹介する。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-036",
+      "title": "メルカリ、AIによるサービスを新たに提供していく場「mercari0」を開始 トレーディングカードとコレクション全体の現在価値を確認できるWebサービスなど",
+      "source": "AI Watch",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2161177.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "dx_private",
+      "category_label": "民間DX事例",
+      "tier": 3,
+      "score": {
+        "total": 44,
+        "relevance": 20,
+        "impact": 14,
+        "actionability": 10
+      },
+      "summary": "メルカリが、AIを前提にゼロから作る新サービスを提供する場「mercari0」を始動し、第一弾の新サービス提供を12月2日から開始した。",
+      "why_important": "AIネイティブなサービス開発の国内事例。",
+      "adxi_insight": "新規事業支援でAIネイティブ開発の進め方の参考にする。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-037",
+      "title": "ZOZOTOWN、商品選びを生成AIに相談できる新機能 購入者レビューの要約や類似商品の検索も",
+      "source": "AI Watch",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2161175.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "dx_private",
+      "category_label": "民間DX事例",
+      "tier": 3,
+      "score": {
+        "total": 44,
+        "relevance": 20,
+        "impact": 14,
+        "actionability": 10
+      },
+      "summary": "ZOZOがZOZOTOWNで、商品選びを生成AIにチャットで相談できる機能の提供を開始した。レビュー要約や類似商品検索も行える。",
+      "why_important": "EC接客への生成AI組み込みの国内事例。",
+      "adxi_insight": "小売・EC顧客向けの接客AI提案の参考事例にする。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-038",
+      "title": "IIJのISP向けメール基盤に不正アクセス 最大約31万件の認証情報が漏えいか",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news027.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "security",
+      "category_label": "AIセキュリティ",
+      "tier": 3,
+      "score": {
+        "total": 44,
+        "relevance": 20,
+        "impact": 15,
+        "actionability": 9
+      },
+      "summary": "IIJが、ISP向けメールSaaSのサーバ1台が不正アクセスを受け、最大13事業者・約31万件のメールアドレスとパスワードが漏えいした可能性があると発表した。",
+      "why_important": "国内大手ISP基盤のインシデント。件数は原典で要確認。",
+      "adxi_insight": "顧客のSaaS委託先管理の見直しを促す話題として共有する。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-039",
+      "title": "三菱地所ら4社、物流DXへヒューマノイドの荷役作業を初期検証 自動運転トラック×施設管制×フィジカルAI荷役の連携を目指す",
+      "source": "AI Watch",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2161355.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "dx_private",
+      "category_label": "民間DX事例",
+      "tier": 3,
+      "score": {
+        "total": 43,
+        "relevance": 19,
+        "impact": 15,
+        "actionability": 9
+      },
+      "summary": "三菱地所とTMIPらが、物流DXに向けてヒューマノイドロボットによる荷役作業の初期検証を11月から開始した。自動運転トラックや施設管制との連携を目指す。",
+      "why_important": "フィジカルAIの物流現場への適用が検証段階に入った。",
+      "adxi_insight": "物流顧客との対話で、フィジカルAIの動向として紹介する。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-040",
+      "title": "MUFGの業務部門が「作る側」に回った理由──米国規制対応の基盤をローコードで内製化した3人の挑戦",
+      "source": "EnterpriseZine",
+      "url": "https://enterprisezine.jp/article/detail/24570",
+      "is_primary": false,
+      "media_url": null,
+      "category": "dx_private",
+      "category_label": "民間DX事例",
+      "tier": 3,
+      "score": {
+        "total": 43,
+        "relevance": 20,
+        "impact": 13,
+        "actionability": 10
+      },
+      "summary": "MUFG融資企画部が、米国金融規制対応の業務基盤をOutSystemsで構築し、業務部門自らが開発する内製化に踏み出した。",
+      "why_important": "業務部門主導の内製化事例。",
+      "adxi_insight": "内製化支援提案で、業務部門の開発体制づくりの参考にする。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-041",
+      "title": "暗号突破を巡る議論は肩透かし？ RSA解読のうわさの真相とPQCに残された課題",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news034.html",
+      "is_primary": false,
+      "media_url": null,
+      "category": "security",
+      "category_label": "AIセキュリティ",
+      "tier": 3,
+      "score": {
+        "total": 42,
+        "relevance": 20,
+        "impact": 13,
+        "actionability": 9
+      },
+      "summary": "「AIがRSA暗号を破った」といううわさについて、実際にはRSAは解読されていないが、Anthropicの研究成果が耐量子暗号の安全性に一石を投じたと解説している。",
+      "why_important": "AIと暗号に関する誤情報と実態の整理。詳細は原文参照。",
+      "adxi_insight": "顧客からの問い合わせ時に正確な説明ができるよう押さえておく。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-042",
+      "title": "調達仕様書等の意見招請に対する回答：「令和9年度住民向け汎用電子申請サービス及びユーザーデータ登録機能の設計・開発等」を掲載しました",
+      "source": "デジタル庁",
+      "url": "https://www.digital.go.jp/procurement/invitation-answer",
+      "is_primary": true,
+      "media_url": null,
+      "category": "dx_gov",
+      "category_label": "行政DX",
+      "tier": 3,
+      "score": {
+        "total": 42,
+        "relevance": 20,
+        "impact": 12,
+        "actionability": 10
+      },
+      "summary": "デジタル庁が「令和9年度住民向け汎用電子申請サービス及びユーザーデータ登録機能の設計・開発等」の調達仕様書等に関する意見招請への回答を掲載した。",
+      "why_important": "行政の電子申請基盤の調達が進んでいる。詳細は原文参照。",
+      "adxi_insight": "行政案件のパートナー動向把握に使う。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-043",
+      "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+      "is_primary": false,
+      "media_url": null,
+      "category": "ai_product",
+      "category_label": "AIプロダクト",
+      "tier": 3,
+      "score": {
+        "total": 41,
+        "relevance": 18,
+        "impact": 13,
+        "actionability": 10
+      },
+      "summary": "Googleが「Search Console」で、AIモードやAI Overviewsなど生成AI検索機能からのクリック数・CTRを確認できるようにした。",
+      "why_important": "AI検索経由の流入を測れるようになり、Web施策の評価軸が変わる。",
+      "adxi_insight": "マーケティング支援でAI検索流入の計測を提案項目に加える。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-044",
+      "title": "未来社会を見据えた人とデジタルの関係の在り方に関する研究会（第8回）",
+      "source": "総務省",
+      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/miraishakaiomisueta/08_siryou_00001.html",
+      "is_primary": true,
+      "media_url": null,
+      "category": "dx_gov",
+      "category_label": "行政DX",
+      "tier": 3,
+      "score": {
+        "total": 40,
+        "relevance": 18,
+        "impact": 12,
+        "actionability": 10
+      },
+      "summary": "総務省が「未来社会を見据えた人とデジタルの関係の在り方に関する研究会」（第8回）を開催する。",
+      "why_important": "デジタル社会の制度議論。詳細は原文参照。",
+      "adxi_insight": "政策動向としてウォッチする。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-045",
+      "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+      "source": "EU Digital Strategy",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "is_primary": true,
+      "media_url": null,
+      "category": "policy",
+      "category_label": "政策・規制",
+      "tier": 3,
+      "score": {
+        "total": 40,
+        "relevance": 18,
+        "impact": 12,
+        "actionability": 10
+      },
+      "summary": "欧州委員会が、同意のない性的画像や児童性的虐待素材を生成するAIシステムの禁止行為に関するガイドライン案について意見募集を行う。",
+      "why_important": "EU AI法の禁止規定の解釈が具体化されつつある。詳細は原文参照。",
+      "adxi_insight": "EU関連顧客向け規制情報として整理する。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-046",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "is_primary": false,
+      "media_url": null,
+      "category": "policy",
+      "category_label": "政策・規制",
+      "tier": 3,
+      "score": {
+        "total": 40,
+        "relevance": 17,
+        "impact": 13,
+        "actionability": 10
+      },
+      "summary": "Instagramが、本物の写真と誤認されうるリアルなAI生成コンテンツにAI表示を求め、未表示コンテンツの取り締まりを強化する。",
+      "why_important": "生成AIコンテンツの表示ルールがプラットフォーム側で厳格化。",
+      "adxi_insight": "広告・マーケ用途の生成AI活用ガイドラインに反映する。",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-047",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "is_primary": false,
+      "media_url": null,
+      "category": "funding",
+      "category_label": "資金調達・投資",
+      "tier": 3,
+      "score": {
+        "total": 40,
+        "relevance": 16,
+        "impact": 14,
+        "actionability": 10
+      },
+      "summary": "AIエージェント向けにWebを整備するOraが、Sequoia、Index、Bessemerから7500万ドルを調達した。設立から半年で評価額4億3500万ドルとされる。",
+      "why_important": "エージェント向けWeb基盤への投資が活発。金額は原典で要確認。",
+      "adxi_insight": "エージェントが扱いやすいWeb・API整備の重要性を顧客に伝える材料になる。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-048",
+      "title": "「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
+      "is_primary": false,
+      "media_url": null,
+      "category": "dx_private",
+      "category_label": "民間DX事例",
+      "tier": 3,
+      "score": {
+        "total": 40,
+        "relevance": 18,
+        "impact": 12,
+        "actionability": 10
+      },
+      "summary": "従業員に社内AIの利用ノルマ（月200回）を課した企業で、利用実態や業績がどう変化したかを分析した香港大学の研究が紹介されている。",
+      "why_important": "AI利用の強制がもたらす副作用を示す研究。詳細は原文参照。",
+      "adxi_insight": "AI定着支援で、ノルマより業務設計を重視する提案の根拠にする。",
+      "published_date": "2026-12-02"
+    }
+  ],
+  "case_studies": [
+    {
+      "company": "みずほフィナンシャルグループ",
+      "title": "みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
+      "source": "ITmedia AI+",
+      "summary": "数千体規模のAIエージェント活用を構想し、アクセス権限とLLM利用コストの管理基盤を整備している。",
+      "adxi_insight": "大規模エージェント展開の統制設計の参考事例として金融顧客に紹介する。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "company": "SCSK",
+      "title": "SCSKがエンジニア4000人を“AI駆動開発”に移行――「高速ウオーターフォール」の全容",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news035.html",
+      "source": "@IT",
+      "summary": "エンジニア4000人を全工程AIエージェント連携の「AI駆動開発」に移行し、高速ウオーターフォールを目指す。",
+      "adxi_insight": "AI駆動開発の工程設計・品質ゲートの比較事例として使う。",
+      "published_date": "2026-12-02"
+    },
+    {
+      "company": "静銀経営コンサルティング（しずおかFG）",
+      "title": "しずおかFGの静銀経営コンサルティング、M&A業務にAIエージェント「SmartDD」導入",
+      "url": "https://enterprisezine.jp/news/detail/25624",
+      "source": "EnterpriseZine",
+      "summary": "M&A業務にAIエージェント「SmartDD」を本格導入した。",
+      "adxi_insight": "地銀の専門業務へのエージェント導入事例として紹介する。",
+      "published_date": "2026-12-02"
+    }
+  ],
+  "stats": {
+    "total_articles": 48,
+    "by_tier": {
+      "1": 6,
+      "2": 18,
+      "3": 24
+    },
+    "by_category": {
+      "vendor_updates": 11,
+      "it_consul": 4,
+      "dx_private": 10,
+      "ai_llm": 1,
+      "ai_product": 6,
+      "dx_gov": 5,
+      "security": 6,
+      "policy": 3,
+      "funding": 2
+    },
+    "primary_source_ratio": 0.35,
+    "window": "2026-12-02..2026-12-03",
+    "collected_total": 135
+  }
+}

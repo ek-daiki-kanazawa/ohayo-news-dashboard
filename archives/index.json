@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-03",
+    "total_articles": 48,
+    "tiers_included": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
     "date": "2026-12-02",
     "total_articles": 46,
     "tiers_included": [
